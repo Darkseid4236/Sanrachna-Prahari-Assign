@@ -1,0 +1,132 @@
+.App {
+  text-align: center;
+}
+/* Header */
+.App-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px;
+  border-bottom: 0px solid black;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Ensures even spacing */
+  padding: 10px 20px;
+  background-color: #f8f9fa; /* Light background */
+}
+.title {
+  flex-grow: 1; /* Allows the title to take up available space */
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+/* Body Layout */
+.App-body {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin-top: 20px;
+}
+.san{
+  
+  top: 10px;
+  left: 500px;
+
+}
+.sens{
+  position: absolute;
+  top: 15%;
+  left: 150px;
+  transform: translateY(-50%);
+}
+
+.App-logo_left {
+  height: 10vmin;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.App-logo_right {
+  height: 10vmin;
+  position: absolute;
+  top: 0px;
+  right: 10px;
+}
+
+
+.project-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.project-button {
+  width: 180px;
+  height: 45px;
+  background-color: white;
+  border: 2px solid black;
+  padding: 5px;
+  margin: 10px 0;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.project-button:hover {
+  background-color: lightgray;
+}
+
+
+.struc {
+  height: 80vmin;
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+}
+
+.sensor-buttons {
+  display: flex;
+  flex-direction: column; /* Stack buttons vertically */
+  align-items: flex-start; /* Align buttons to the left */
+  gap: 10px; /* Spacing between buttons */
+  margin-top: 60px;
+  margin-left: -100px; /* Shift to the left */
+}
+
+.sensor-button {
+  background-color: #ffcc00; /* Bright yellow */
+  color: black; /* Black text for contrast */
+  border: 2px solid #ff9900; /* Slightly darker yellow-orange border */
+  padding: 12px 20px; /* Make buttons larger */
+  width: 150px; /* Fixed width for equal-sized rectangles */
+  height: 40px; /* Fixed height for uniform shape */
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center; /* Center text inside button */
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  border-radius: 5px; /* Slightly rounded corners */
+}
+
+.sensor-button:hover {
+  background-color: #ffaa00; /* Darker yellow on hover */
+  transform: scale(1.05); /* Slight zoom effect */
+}
+
+.sensor-button:active {
+  background-color: #ff8800; /* Even darker when clicked */
+  transform: scale(0.95);
+}
+
+
+/*
+.sensor-button:hover {
+  background-color: orange;
+}
+  */
